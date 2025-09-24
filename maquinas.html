@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesada Máquinas - Locação de Equipamentos Pesados</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('http://static.photos/construction/1200x630/5');
+            background-size: cover;
+            background-position: center;
+        }
+        .equipment-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-100">
+    <!-- Navigation -->
+    <nav class="bg-yellow-600 text-white shadow-lg">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <i data-feather="tool" class="w-8 h-8"></i>
+                <span class="font-bold text-xl">Pesada Máquinas</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#servicos" class="hover:text-gray-200">Serviços</a>
+                <a href="#equipamentos" class="hover:text-gray-200">Equipamentos</a>
+                <a href="#sobre" class="hover:text-gray-200">Sobre Nós</a>
+                <a href="#contato" class="hover:text-gray-200">Contato</a>
+            </div>
+            <button class="md:hidden focus:outline-none" id="menu-btn">
+                <i data-feather="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden bg-yellow-700 px-6 py-2" id="mobile-menu">
+            <a href="#servicos" class="block py-2 hover:text-gray-200">Serviços</a>
+            <a href="#equipamentos" class="block py-2 hover:text-gray-200">Equipamentos</a>
+            <a href="#sobre" class="block py-2 hover:text-gray-200">Sobre Nós</a>
+            <a href="#contato" class="block py-2 hover:text-gray-200">Contato</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg text-white py-20 md:py-32">
+        <div class="container mx-auto px-6 text-center" data-aos="fade-up">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Soluções em Máquinas Pesadas</h1>
+            <p class="text-xl md:text-2xl mb-8">Locação de equipamentos de alta qualidade para sua obra</p>
+            <a href="#contato" class="bg-yellow-600 hover:bg-yellow-700 text-white font-bold py-3 px-8 rounded-lg text-lg transition duration-300 inline-block">
+                Solicite um Orçamento
+            </a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicos" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Nossos Serviços</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-100 p-6 rounded-lg shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-yellow-600 mb-4">
+                        <i data-feather="clock" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Locação de Equipamentos</h3>
+                    <p class="text-gray-600">Aluguel de máquinas pesadas por hora, dia, semana ou mês, com operadores qualificados ou sem operador.</p>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-yellow-600 mb-4">
+                        <i data-feather="truck" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Transporte de Máquinas</h3>
+                    <p class="text-gray-600">Serviço completo de transporte de equipamentos pesados para qualquer localidade com toda segurança.</p>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg shadow-md" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-yellow-600 mb-4">
+                        <i data-feather="settings" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Manutenção Especializada</h3>
+                    <p class="text-gray-600">Equipe técnica especializada para manutenção preventiva e corretiva de todos os nossos equipamentos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment Section -->
+    <section id="equipamentos" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Nossos Equipamentos</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Equipment 1 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md equipment-card transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/construction/640x360/1" alt="Escavadeira Hidráulica" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Escavadeira Hidráulica</h3>
+                        <p class="text-gray-600 mb-4">Modelos de 8 a 35 toneladas, ideais para escavações, demolições e movimentação de terra.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-yellow-600">A partir de R$ 150/h</span>
+                            <button class="text-yellow-600 hover:text-yellow-700 font-semibold">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Equipment 2 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md equipment-card transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/construction/640x360/2" alt="Pá Carregadeira" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Pá Carregadeira</h3>
+                        <p class="text-gray-600 mb-4">Equipamentos de 1.5 a 5 m³ de capacidade, perfeitos para carregamento de materiais.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-yellow-600">A partir de R$ 120/h</span>
+                            <button class="text-yellow-600 hover:text-yellow-700 font-semibold">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Equipment 3 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md equipment-card transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <img src="http://static.photos/construction/640x360/3" alt="Rolo Compactador" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Rolo Compactador</h3>
+                        <p class="text-gray-600 mb-4">Compactação de solos em aterros, bases e sub-bases de pavimentação com diversos modelos.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-yellow-600">A partir de R$ 100/h</span>
+                            <button class="text-yellow-600 hover:text-yellow-700 font-semibold">Detalhes</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12" data-aos="fade-up">
+                <a href="#contato" class="bg-yellow-600 hover:bg-yellow-700 text-white font-bold py-3 px-8 rounded-lg text-lg transition duration-300 inline-block">
+                    Ver Todos os Equipamentos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0" data-aos="fade-right">
+                    <img src="http://static.photos/construction/640x360/4" alt="Nossa Equipe" class="rounded-lg shadow-lg w-full">
+                </div>
+                <div class="md:w-1/2 md:pl-12" data-aos="fade-left">
+                    <h2 class="text-3xl font-bold mb-6">Sobre a Pesada Máquinas</h2>
+                    <p class="text-gray-600 mb-4">Com mais de 15 anos de experiência no mercado, a Pesada Máquinas se consolidou como referência em locação de equipamentos pesados na região.</p>
+                    <p class="text-gray-600 mb-4">Nossa frota é composta por máquinas modernas e bem conservadas, passando por rigorosa manutenção preventiva para garantir o melhor desempenho em sua obra.</p>
+                    <p class="text-gray-600 mb-6">Trabalhamos com equipe especializada e comprometida com a segurança e qualidade dos serviços prestados.</p>
+                    <div class="flex space-x-4">
+                        <div class="bg-yellow-100 p-4 rounded-lg text-center">
+                            <div class="text-yellow-600 font-bold text-2xl">15+</div>
+                            <div class="text-gray-600">Anos no mercado</div>
+                        </div>
+                        <div class="bg-yellow-100 p-4 rounded-lg text-center">
+                            <div class="text-yellow-600 font-bold text-2xl">50+</div>
+                            <div class="text-gray-600">Equipamentos</div>
+                        </div>
+                        <div class="bg-yellow-100 p-4 rounded-lg text-center">
+                            <div class="text-yellow-600 font-bold text-2xl">200+</div>
+                            <div class="text-gray-600">Clientes atendidos</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">O Que Nossos Clientes Dizem</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-yellow-500 mb-4">
+                        <i data-feather="star" class="w-5 h-5 inline"></i>
+                        <i data-feather="star" class="w-5 h-5 inline"></i>
+                        <i data-feather="star" class="w-5 h-5 inline"></i>
+                        <i data-feather="star" class="w-5 h-5 inline"></i>
+                        <i data-feather="star" class="w-5 h-5 inline"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Excelente atendimento e equipamentos em perfeito estado. A escavadeira que alugamos superou nossas expectativas."</p>
+                    <div class="flex items-center">
+                        <div class="font-semibold">Carlos Mendes</div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-yellow-500 mb-4">
+                        <i data-feather="star" class="w-5 h-5 inline"></i>
+                        <i data-feather="star" class="w-5 h-5 inline"></i>
+                        <i data-feather="star" class="w-5 h-5 inline"></i>
+                        <i data-feather="star" class="w-5 h-5 inline"></i>
+                        <i data-feather="star" class="w-5 h-5 inline"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Sempre que precisamos de equipamentos pesados, a Pesada Máquinas é nossa primeira opção. Confiável e profissional."</p>
+                    <div class="flex items-center">
+                        <div class="font-semibold">Ana Paula Construções</div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-yellow-500 mb-4">
+                        <i data-feather="star" class="w-5 h-5 inline"></i>
+                        <i data-feather="star" class="w-5 h-5 inline"></i>
+                        <i data-feather="star" class="w-5 h-5 inline"></i>
+                        <i data-feather="star" class="w-5 h-5 inline"></i>
+                        <i data-feather="star" class="w-5 h-5 inline"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4">"O transporte das máquinas foi pontual e o operador que nos enviaram era extremamente competente. Recomendo!"</p>
+                    <div class="flex items-center">
+                        <div class="font-semibold">Construtora Horizonte</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="py-16 bg-yellow-600 text-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Entre em Contato</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <h3 class="text-xl font-semibold mb-4">Solicite um Orçamento</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <label for="name" class="block mb-1">Nome</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 rounded bg-yellow-500 text-white placeholder-yellow-300 focus:outline-none focus:ring-2 focus:ring-white">
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-1">E-mail</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 rounded bg-yellow-500 text-white placeholder-yellow-300 focus:outline-none focus:ring-2 focus:ring-white">
+                        </div>
+                        <div>
+                            <label for="phone" class="block mb-1">Telefone</label>
+                            <input type="tel" id="phone" class="w-full px-4 py-2 rounded bg-yellow-500 text-white placeholder-yellow-300 focus:outline-none focus:ring-2 focus:ring-white">
+                        </div>
+                        <div>
+                            <label for="equipment" class="block mb-1">Equipamento de Interesse</label>
+                            <select id="equipment" class="w-full px-4 py-2 rounded bg-yellow-500 text-white focus:outline-none focus:ring-2 focus:ring-white">
+                                <option value="">Selecione...</option>
+                                <option value="escavadeira">Escavadeira Hidráulica</option>
+                                <option value="pa">Pá Carregadeira</option>
+                                <option value="rolo">Rolo Compactador</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="message" class="block mb-1">Mensagem</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 rounded bg-yellow-500 text-white placeholder-yellow-300 focus:outline-none focus:ring-2 focus:ring-white"></textarea>
+                        </div>
+                        <button type="submit" class="bg-white text-yellow-600 font-bold py-3 px-6 rounded hover:bg-gray-100 transition duration-300">
+                            Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+                <div data-aos="fade-left">
+                    <h3 class="text-xl font-semibold mb-4">Nossos Contatos</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <i data-feather="map-pin" class="w-6 h-6 mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold">Endereço</h4>
+                                <p>Av. das Máquinas, 1234 - Bairro Industrial<br>Cidade/Estado - CEP 12345-678</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="phone" class="w-6 h-6 mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold">Telefones</h4>
+                                <p>(11) 1234-5678<br>(11) 98765-4321 (WhatsApp)</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="mail" class="w-6 h-6 mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold">E-mail</h4>
+                                <p>contato@pesadamaquinas.com.br</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="clock" class="w-6 h-6 mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold">Horário de Funcionamento</h4>
+                                <p>Segunda a Sexta: 7h às 18h<br>Sábado: 7h às 12h</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <h4 class="font-semibold mb-4">Siga-nos</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-white text-yellow-600 p-2 rounded-full hover:bg-gray-100 transition duration-300">
+                                <i data-feather="facebook" class="w-5 h-5"></i>
+                            </a>
+                            <a href="#" class="bg-white text-yellow-600 p-2 rounded-full hover:bg-gray-100 transition duration-300">
+                                <i data-feather="instagram" class="w-5 h-5"></i>
+                            </a>
+                            <a href="#" class="bg-white text-yellow-600 p-2 rounded-full hover:bg-gray-100 transition duration-300">
+                                <i data-feather="linkedin" class="w-5 h-5"></i>
+                            </a>
+                            <a href="#" class="bg-white text-yellow-600 p-2 rounded-full hover:bg-gray-100 transition duration-300">
+                                <i data-feather="youtube" class="w-5 h-5"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center space-x-2">
+                        <i data-feather="tool" class="w-6 h-6 text-yellow-500"></i>
+                        <span class="font-bold">Pesada Máquinas</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mt-2">Soluções completas em equipamentos pesados desde 2008.</p>
+                </div>
+                <div class="text-gray-400 text-sm">
+                    &copy; 2023 Pesada Máquinas. Todos os direitos reservados.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Initialize animations and icons
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        
+        feather.replace();
+    </script>
+</body>
+</html>
